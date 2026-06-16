@@ -201,8 +201,6 @@ router.post(
   }
 );
 
-// POST
-
 router.post("/register", function (req, res) {
   const user = new userModel({
     username: req.body.username,
@@ -232,7 +230,7 @@ router.get("/logout", function (req, res) {
       return next(err);
     }
     res.redirect("/login");
-  });
+  }); 
 });
 
 function isLoggedIn(req, res, next) {
